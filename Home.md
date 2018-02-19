@@ -7,6 +7,6 @@
 1. Написать отчёт по выполненной лабораторной работе, распечатать и принести преподавателю;
 2. Результаты лабораторных работ необходимо выкладывать на Github.
 
-## Почта - leonteivan@gmail.com
+### Почта - leonteivan@gmail.com
 
 ## [Посещения](https://docs.google.com/spreadsheets/d/1r-aiZTUrfgGht7JWAPk9slyUyMy3uZGPir3rxxAXs6Y/edit#gid=0)
