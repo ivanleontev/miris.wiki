@@ -7,3 +7,4 @@
 1. Написать отчёт по выполненной лабораторной работы, распечатать и принести преподавателю;
 2. Результаты лабораторных работ необходимо выкладывать на Github.
 
+## [Посещения](https://docs.google.com/spreadsheets/d/1r-aiZTUrfgGht7JWAPk9slyUyMy3uZGPir3rxxAXs6Y/edit#gid=0)
